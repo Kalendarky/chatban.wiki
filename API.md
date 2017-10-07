@@ -3,7 +3,8 @@ Ako pouzit chatban API ?
 
 (stiahneme si chatban.inc a dáme do zložky include)
 Potom do pluginu na začiatok dáme:
-#include <chatban>
+
+include <chatban>
 
 Odomknú sa funkcie:
 chatban_isbanned(id) //zisti cim je hrac zabanovany
